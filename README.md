@@ -1,24 +1,16 @@
-# MaLa Arcade Frontend — Releases
+# MaLa 2 - releases
 
-## Download
+MaLa is an arcade cabinet frontend for MAME and other emulators.
 
-The latest release is available under [Releases](../../releases).
+| Your Windows | Download |
+|---|---|
+| Windows 10 or 11 | **MaLa 2** - this page, [Releases](https://github.com/DrLoader/MaLa-Releases/releases) |
+| Windows 98, ME or XP | **MaLa 1.x** - [MaLa-1.x](https://github.com/DrLoader/MaLa-1.x/releases) |
 
-## Beta Releases
+MaLa 2 is targeted at Windows 10 and 11. Most features also run
+on Windows 7, but Windows 7 is not a supported version.
 
-Beta releases are available to testers via private link.  
-Beta releases are marked as **Pre-release** and do not appear as the latest version.
+Read the Read Me First in the download before installing, and
+install into a copy of your MaLa folder, not over your working one.
 
-## Requirements
-
-- Windows 10 or Windows 11 (32-bit build)
-- ARM-based systems supported via virtualisation (e.g. VMware Fusion on Apple Silicon)
-
-## Bug Reports
-
-Please report bugs using [GitHub Issues](../../issues).
-
-## About MaLa
-
-MaLa is a MAME/arcade cabinet frontend originally released in the early 2000s.  
-Version 2.00 is a major modernisation release — updated from Delphi 2007 to Delphi 12.
+Website: [malafe.net](https://malafe.net)
