@@ -2,6 +2,8 @@
 
 MaLa is an arcade cabinet frontend for MAME and other emulators.
 
+https://github.com/DrLoader/MaLa-Releases/releases
+
 | Your Windows | Download |
 |---|---|
 | Windows 10 or 11 | **MaLa 2** - this page, [Releases](https://github.com/DrLoader/MaLa-Releases/releases) |
