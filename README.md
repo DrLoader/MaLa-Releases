@@ -2,7 +2,7 @@
 
 MaLa is an arcade cabinet frontend for MAME and other emulators.
 
-**Latest: MaLa 2.00 (December 2026)** - see Releases.
+**Latest: MaLa 2.01 (December 2026)** - see Releases.
 
 https://github.com/DrLoader/MaLa-Releases/releases
 
